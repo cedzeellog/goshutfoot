@@ -17,12 +17,6 @@ void reverse_text() {
     (void)rev;
 }
 
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -33,17 +27,16 @@ void is_palindrome() {
 }
 
 extern "C" int swift_compass();
-extern "C" void gentle_prism();
-extern "C" void noble_hollow();
-extern "C" void subtle_meadow();
+extern "C" void lunar_thorn();
+extern "C" void swift_fjord();
+extern "C" void quiet_vale();
 
 int main() {
     swap_values();
     reverse_text();
-    absolute_diff();
     is_palindrome();
-    gentle_prism();
-    noble_hollow();
-    subtle_meadow();
+    lunar_thorn();
+    swift_fjord();
+    quiet_vale();
     return swift_compass();
 }
